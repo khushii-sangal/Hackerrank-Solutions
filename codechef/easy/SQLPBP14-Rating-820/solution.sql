@@ -1,0 +1,3 @@
+-- your code goes here
+
+SELECT AVG(SALARY) AS AVG_SALARY FROM WORKS;
